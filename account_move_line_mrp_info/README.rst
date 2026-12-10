@@ -50,44 +50,4 @@ Usage
   review the details of a move that is associated to a journal item
   through 'Invoicing > Accounting > Journal Entries (or Journal items)'.
 
-Bug Tracker
-===========
 
-Bugs are tracked on `GitHub Issues <https://github.com/OCA/manufacture/issues>`_.
-In case of trouble, please check there if your issue has already been reported.
-If you spotted it first, help us to smash it by providing a detailed and welcomed
-`feedback <https://github.com/OCA/manufacture/issues/new?body=module:%20account_move_line_mrp_info%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
-
-Do not contact contributors directly about support or help with technical issues.
-
-Credits
-=======
-
-Authors
--------
-
-* ForgeFlow
-
-Contributors
-------------
-
-- Nuria Xifre Martin <nuria.xifre@forgeflow.com>
-- Thiago Mulero <thiago.mulero@forgeflow.com>
-- Jasmin Solanki <jasmin.solanki@forgeflow.com>
-
-Maintainers
------------
-
-This module is maintained by the OCA.
-
-.. image:: https://odoo-community.org/logo.png
-   :alt: Odoo Community Association
-   :target: https://odoo-community.org
-
-OCA, or the Odoo Community Association, is a nonprofit organization whose
-mission is to support the collaborative development of Odoo features and
-promote its widespread use.
-
-This module is part of the `OCA/manufacture <https://github.com/OCA/manufacture/tree/19.0/account_move_line_mrp_info>`_ project on GitHub.
-
-You are welcome to contribute. To learn how please visit https://odoo-community.org/page/Contribute.
