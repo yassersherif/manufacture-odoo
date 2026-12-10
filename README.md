@@ -14,7 +14,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [account_move_line_mrp_info](account_move_line_mrp_info/) | 19.0.1.0.0 |  | Account Move Line Mrp Info
-[mrp_attachment_mgmt](mrp_attachment_mgmt/) | 19.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Mrp Attachment Mgmt
+[mrp_attachment_mgmt](mrp_attachment_mgmt/) | 19.0.1.0.0 || Mrp Attachment Mgmt
 [mrp_bom_component_mass_change](mrp_bom_component_mass_change/) | 19.0.1.0.0 |  | Add, replace or remove a component in several BoMs at once
 [mrp_bom_component_menu](mrp_bom_component_menu/) | 19.0.1.0.0 |  | MRP BOM Component Menu
 [mrp_bom_hierarchy](mrp_bom_hierarchy/) | 19.0.1.0.0 |  | Make it easy to navigate through BoM hierarchy.
@@ -33,9 +33,9 @@ addon | version | maintainers | summary
 [mrp_production_push_mto_qty](mrp_production_push_mto_qty/) | 19.0.1.0.0 |  | Push the quantity produced by a manufacturing order to the demand of the ensuing MTO moves
 [mrp_production_unique_lot](mrp_production_unique_lot/) | 19.0.1.0.0 |  | Ensures that production lot numbers are unique and cannot be reused in another manufacturing order.
 [mrp_progress_button](mrp_progress_button/) | 19.0.1.0.0 |  | Add a button on MO to make the MO state 'In Progress'
-[mrp_repair_order](mrp_repair_order/) | 19.0.1.0.0 | <a href='https://github.com/peluko00'><img src='https://github.com/peluko00.png' width='32' height='32' style='border-radius:50%;' alt='peluko00'/></a> | Create repair order from manufacturing order
+[mrp_repair_order](mrp_repair_order/) | 19.0.1.0.0 || Create repair order from manufacturing order
 [mrp_sale_info](mrp_sale_info/) | 19.0.1.0.0 |  | Adds sale information to Manufacturing models
-[mrp_subcontracting_inhibit](mrp_subcontracting_inhibit/) | 19.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Inhibit subcontracting flow on demand
+[mrp_subcontracting_inhibit](mrp_subcontracting_inhibit/) | 19.0.1.0.0 || Inhibit subcontracting flow on demand
 [mrp_subcontracting_purchase_link](mrp_subcontracting_purchase_link/) | 19.0.1.1.0 |  | Link Purchase Order Line to Subcontract Productions
 [mrp_subcontracting_resupply_status](mrp_subcontracting_resupply_status/) | 19.0.1.0.0 |  | MRP Subcontracting Resupply Status
 [mrp_subcontracting_skip_no_negative](mrp_subcontracting_skip_no_negative/) | 19.0.1.0.0 || MRP Subcontracting Skip No Negative
